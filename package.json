@@ -1,0 +1,10 @@
+{
+  "name": "vwo-tableau-powerbi-holdout-lift-auditor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Holdout lift auditor for validating VWO treatment integrity against Tableau and Power BI readouts.",
+  "scripts": {
+    "test": "node scripts/validate.js"
+  },
+  "license": "AGPL-3.0-only"
+}
